@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form action="" method="GET">
+        <label for="NOM">Ingrese su Nombre:</label>
+        <br>
+        <input type="text" placeholder="Escribe tu Nombre" maxlength="8" minlength="1" name="nombre" id="NOM">
+        <br><br>
+        <label for="PASS">Ingrese su password</label>
+        <br>
+        <input type="password" name="password" id="PASS"> 
+        <br><br>
+        <label for="EMAIL">ingrese su email</label>
+        <br>
+        <input type="email" name="email" id="EMAIL">
+        <br><br>
+        <label for="EDAD">Ingrese su Edad</label>
+        <br>
+        <input type="number" min="1" max="100" name="Edad" id="EDAD">
+        <br><br><br>
+        <input type="checkbox" name="sexo" value="masculino">Masculino 
+        <input type="checkbox" name="sexo" value="femenino">Femenino
+        <br><br>
+        <input type="radio" name="sexo">Hombre
+        <input type="radio" name="sexo">Mujer
+        <br><br>
+        <input type="button" value="Boton Enviar">
+        <input type="submit" value="Boton submit">
+        <br><br>
+        <select name="pais" id="">
+            <option value="mexico">Mexico</option>
+            <option value="colombia">Colombia</option>
+        </select>
+        <input type="color" name="color" id="">
+        <input type="range" name="rango">
+
+    </form>
+</body>
+</html>
